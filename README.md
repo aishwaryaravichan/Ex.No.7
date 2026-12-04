@@ -157,28 +157,10 @@ Here is a simple daily task plan:
 | Detailed Prompt | Includes priority and time | Organized daily schedule |
 | Advanced Prompt | Includes role, context, and preferences | Personalized productivity report |
 
-## Advantages
-
-- Saves time in organizing daily activities.
-- Improves time management.
-- Helps prioritize important tasks.
-- Provides personalized suggestions.
-- Encourages healthy daily habits.
-- Improves natural language interaction.
-- Demonstrates practical applications of LLMs.
-- Develops creativity and problem-solving skills.
-
 ## Conclusion
 
 The Personal Productivity Assistant demonstrates how prompt engineering can be used to develop practical applications using Large Language Models. By using simple, detailed, and advanced prompts, users can generate better responses and organize their daily activities effectively. The experiment helps students understand how AI can be adapted to personal needs and how prompt engineering supports creativity and practical problem-solving.
 
 ## Result
-
 The lab exercise resulted in the creation of a prototype concept for a Personal Productivity Assistant powered by Large Language Models.
-
 Students were able to:
-
-- Understand how to tailor LLM prompts to real-life applications.
-- Foster creativity by designing features suited to their personal or academic lives.
-- Learn prompt engineering techniques for optimal interaction with AI tools.
-- Experience the versatility and utility of Generative AI in solving everyday problems.
