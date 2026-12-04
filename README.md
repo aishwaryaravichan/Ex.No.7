@@ -163,4 +163,3 @@ The Personal Productivity Assistant demonstrates how prompt engineering can be u
 
 ## Result
 The lab exercise resulted in the creation of a prototype concept for a Personal Productivity Assistant powered by Large Language Models.
-Students were able to:
